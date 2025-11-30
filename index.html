@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProSports - Premium Sports Equipment & Accessories</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">⚡ ProSports</a></div>
+            <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="fitness.html">Fitness Equipment</a></li>
+                    <li><a href="team.html">Team Sports</a></li>
+                    <li><a href="outdoor.html">Outdoor Sports</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="cart-actions">
+                <div class="cart-icon" id="cartIcon">🛒 <span class="cart-count" id="cartCount">0</span></div>
+                <button class="clear-cart" id="clearCartBtn" title="Empty cart" aria-label="Empty cart">✖</button>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">☰</div>
+        </nav>
+    </header>
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <h1>Elevate Your Game</h1>
+            <p>Premium sports equipment and accessories for professionals and enthusiasts</p>
+            <a class="cta-button" href="fitness.html">Shop Now</a>
+        </section>
+        <section class="categories">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card" onclick="window.location='fitness.html'">
+                    <div class="category-icon">🏋️</div>
+                    <h3>Fitness Equipment</h3>
+                    <p>Weights,
+                        resistance bands,
+                        yoga mats</p>
+                </div>
+                <div class="category-card" onclick="window.location='team.html'">
+                    <div class="category-icon">⚽</div>
+                    <h3>Team Sports</h3>
+                    <p>Football,
+                        basketball,
+                        volleyball gear</p>
+                </div>
+                <div class="category-card" onclick="window.location='outdoor.html'">
+                    <div class="category-icon">🏃</div>
+                    <h3>Outdoor Sports</h3>
+                    <p>Running,
+                        cycling,
+                        hiking essentials</p>
+                </div>
+                <div class="category-card" onclick="window.location='accessories.html'">
+                    <div class="category-icon">🎽</div>
+                    <h3>Accessories</h3>
+                    <p>Bags,
+                        bottles,
+                        protective gear</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- Category pages moved to separate files (fitness.html, team.html, outdoor.html, accessories.html) -->
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About ProSports</h3>
+                <p>Your trusted partner for premium sports equipment and accessories. We
+                    serve both professional athletes and fitness enthusiasts with
+                    top-quality gear.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="fitness.html">Fitness Equipment</a></li>
+                    <li><a href="team.html">Team Sports</a></li>
+                    <li><a href="outdoor.html">Outdoor Sports</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a>Shipping Info</a></li>
+                    <li><a>Returns</a></li>
+                    <li><a>FAQs</a></li>
+                    <li><a>Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <span>📘</span><span>📷</span><span>🐦</span><span>📺</span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy;
+                2024 ProSports. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+
+    
+</body>
+
+</html>

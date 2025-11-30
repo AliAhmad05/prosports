@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProSports - Contact Us</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo"><a href="index.html">⚡ ProSports</a></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fitness.html">Fitness Equipment</a></li>
+        <li><a href="team.html">Team Sports</a></li>
+        <li><a href="outdoor.html">Outdoor Sports</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="cart-actions">
+        <div class="cart-icon" id="cartIcon">🛒 <span class="cart-count" id="cartCount">0</span></div>
+        <button class="clear-cart" id="clearCartBtn" title="Empty cart" aria-label="Empty cart">✖</button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">☰</div>
+    </nav>
+  </header>
+
+  <main class="category-page contact-page">
+    <div class="page-header">
+      <h1>📬 Contact Us</h1>
+      <p>If you have any questions, suggestions or need help — we’re happy to help. Fill out the form below and our team will get back to you.</p>
+    </div>
+
+    <section class="contact-grid">
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Your full name" required autocomplete="name">
+          <span class="field-note">We'll address you by this name.</span>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="f250566@cfd.nu.edu.pk" required autocomplete="email">
+          <span class="field-note">We only use this to reply to you.</span>
+        </div>
+
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="What's this about?" required>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell us more..." required></textarea>
+        </div>
+
+        <div class="form-row form-actions">
+          <button type="submit" class="add-to-cart">Send Message</button>
+          <button type="button" id="resetContact" class="clear-cart">Reset</button>
+        </div>
+
+        <div id="contactStatus" class="contact-status" aria-live="polite"></div>
+      </form>
+
+      <aside class="contact-info">
+        <h3>Other ways to reach us</h3>
+        <ul>
+          <li><strong>Email</strong>: f250566@cfd.nu.edu.pk</li>
+          <li><strong>Phone</strong>: +92 312 3456789</li>
+          <li><strong>Open hours</strong>: Mon — Sat, 9:00 — 18:00</li>
+        </ul>
+
+        <h3>Visit our store</h3>
+        <p>123 Sports Lane, Fitness City — we offer in-person consultations and test-trials by appointment.</p>
+
+        <h3>Privacy</h3>
+        <p>We keep your message private. We won't share your email or message with third parties.</p>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Footer (same as other pages) -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About ProSports</h3>
+        <p>Your trusted partner for premium sports equipment and accessories. We
+          serve both professional athletes and fitness enthusiasts with
+          top-quality gear.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fitness.html">Fitness Equipment</a></li>
+          <li><a href="team.html">Team Sports</a></li>
+          <li><a href="outdoor.html">Outdoor Sports</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Customer Service</h3>
+        <ul>
+          <li><a>Shipping Info</a></li>
+          <li><a>Returns</a></li>
+          <li><a>FAQs</a></li>
+          <li><a>Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <span>📘</span><span>📷</span><span>🐦</span><span>📺</span>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2024 ProSports. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
